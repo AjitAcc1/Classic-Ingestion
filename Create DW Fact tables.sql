@@ -1,4 +1,6 @@
-CREATE TABLE fact_sales (
+USE ECommerce_DW;
+GO
+    CREATE TABLE fact_sales (
     sales_key INT IDENTITY(1,1) PRIMARY KEY,
     invoice_key INT,
     product_key INT,
